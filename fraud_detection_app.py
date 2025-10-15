@@ -3,10 +3,10 @@ import pandas as pd
 import numpy as np
 import tensorflow as tf
 from sklearn.preprocessing import StandardScaler
-from sklearn.metrics import roc_auc_score
 import plotly.express as px
 import os
 import plotly.graph_objects as go
+from sklearn.metrics import roc_auc_score, confusion_matrix, precision_score, recall_score, f1_score
 
 # -----------------------
 # CONFIGURATION STREAMLIT
@@ -171,7 +171,7 @@ with col3:
 # -----------------------
 # ÉVALUATION RAPIDE
 # -----------------------
-from sklearn.metrics import roc_auc_score, confusion_matrix, precision_score, recall_score, f1_score
+
 
 # --- Préparation des données (tu as déjà fait quelque chose de similaire) ---
 X = dforig.drop(columns=["Class", "Time"])
